@@ -47,7 +47,7 @@ const carteraCierres = {
   BETA:    { Amazing:[7,10,10,9], Expected:[6,9,9,8], Reality:[9,10,9,9] },
   GAMMA:   { Amazing:[8,9,8,9], Expected:[7,8,7,8], Reality:[6,8,9,7] },
   DELTA:   { Amazing:[9,9,10,10], Expected:[8,7,9,9], Reality:[7,7,9,2] },
-  EPSILON: { Amazing:[8,9,9,9], Expected:[7,8,8,8], Reality:[5,2,8,8] },
+  EPSILON: { Amazing:[8,9,9,9], Expected:[7,8,8,8], Reality:[5,2,8,6] },
   ZETA:    { Amazing:[0,2,4,6], Expected:[0,2,3,5], Reality:[0,0,0,6] },
 };
 
